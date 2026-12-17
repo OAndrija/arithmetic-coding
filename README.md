@@ -40,13 +40,13 @@ Average of 100 runs per file. Every file decompresses to an exact copy of the or
 | `assassin.wav` | 288.8 KB | 149.9 KB | 1.93 | 25 ms | 203 ms |
 | `lena.bmp` | 2.17 MB | 1.89 MB | 1.15 | 261 ms | 1061 ms |
 
-![Compression ratio per file](rezultati/chart_ratio.png)
+![Compression ratio per file](results/chart_ratio.png)
 
 Text and audio compress to about half their size. The image barely compresses, because its pixel values are spread over almost all 256 byte values, and an order-0 model can't use the fact that neighbouring pixels are similar.
 
 Decompression is 4 to 8 times slower than compression. For every decoded byte the decoder searches the 256 intervals one by one to find the right symbol; a binary search over the cumulative frequencies would be the next improvement.
 
-More charts are in [`rezultati/`](rezultati/), and the full report (in Slovene) is [`porocilo.pdf`](porocilo.pdf).
+More charts are in [`results`](results/), and the full report (in Slovene) is [`docs/porocilo.pdf`](docs/porocilo.pdf).
 
 ## Building
 

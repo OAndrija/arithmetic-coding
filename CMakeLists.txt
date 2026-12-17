@@ -3,8 +3,8 @@ project(vaja1)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(vaja1 main.cpp
-        ArithmeticCoder.cpp
-        ArithmeticCoder.h
-        BitWriter.h
-        BitReader.h)
+add_executable(vaja1 src/main.cpp
+        src/ArithmeticCoder.cpp
+        src/ArithmeticCoder.h
+        src/BitWriter.h
+        src/BitReader.h)

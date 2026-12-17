@@ -1,10 +1,10 @@
-#include "ArithmeticCoder.h"
+#include "../ArithmeticCoder.h"
 
 #include <iostream>
 #include <vector>
 
-#include "BitWriter.h"
-#include "BitReader.h"
+#include "../BitWriter.h"
+#include "../BitReader.h"
 
 void ArithmeticCoder::compress(std::ifstream &input, std::ofstream &output) {
     //Frequency table
